@@ -1,1 +1,1 @@
-Welcome to the simple-messenger wiki!
+Это страница с Wiki проекта Simple Messenger

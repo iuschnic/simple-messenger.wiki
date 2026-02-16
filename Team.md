@@ -11,7 +11,7 @@
 **Роль:** Undefined
 
 ### Федченко Анастасия
-![Егор](images/nastya.jpg)    
+<img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/684f97d8-dcc2-4cfe-b87c-06d6a27087b9" />   
 **Telegram:** https://t.me/anastasiia_fedchenko  
 
 **Роль:** Undefined
@@ -29,7 +29,7 @@
 **Роль:** Undefined
 
 ### Сидякина Елена
-![Егор](images/elena.jpg)    
+<img width="961" height="1280" alt="image" src="https://github.com/user-attachments/assets/deb8852a-023e-4126-a3c0-bb38ff6aab3b" />   
 **Telegram:** https://t.me/mari_mi_n  
 
 **Роль:** Undefined

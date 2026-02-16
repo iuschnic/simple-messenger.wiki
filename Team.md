@@ -30,6 +30,8 @@
 **Роль:** Undefined
 
 ### Сидякина Елена 
+![photo_2026-02-15_20-47-09](https://github.com/user-attachments/assets/ff1dd1df-8623-4a47-ad57-33ff13453e08)
+
 **Telegram:** https://t.me/mari_mi_n  
 
 **Роль:** Undefined

@@ -12,7 +12,6 @@
 
 ### Федченко Анастасия  
 
-
 **Telegram:** https://t.me/anastasiia_fedchenko  
 
 **Роль:** Undefined

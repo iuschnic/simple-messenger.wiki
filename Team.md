@@ -11,6 +11,8 @@
 **Роль:** Undefined
 
 ### Федченко Анастасия  
+![photo_2026-02-15_20-38-09](https://github.com/user-attachments/assets/16e3e0b1-7201-47b4-86c1-4279e23a76be)
+
 **Telegram:** https://t.me/anastasiia_fedchenko  
 
 **Роль:** Undefined

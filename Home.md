@@ -1,6 +1,6 @@
 # Документация Simple Messenger
 
-Добро пожаловать в документацию Simple Messenger!
+Добро пожаловать в документацию Min Messenger!
 
 ## Содержание
 - [Техническое задание](Specification)

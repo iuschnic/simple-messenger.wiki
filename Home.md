@@ -1,4 +1,4 @@
-# Документация Simple Messenger
+# Документация Min Messenger
 
 Добро пожаловать в документацию Min Messenger!
 

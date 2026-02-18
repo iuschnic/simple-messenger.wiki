@@ -20,6 +20,7 @@
 ### Мазуров Тимофей
 
 ![photo_2026-01-29_16-22-41](https://github.com/user-attachments/assets/ad96422c-df1b-44c4-862e-ad18737ddd57)
+
 **Telegram:** https://t.me/whither_1  
 
 **Роль:** Undefined

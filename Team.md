@@ -26,7 +26,9 @@
 **Роль:** Undefined
 
 ### Чикин Павел
-![Егор](images/pavel.jpg)    
+  
+![f5f4afbc-457f-406c-9129-33dcd1ba8995](https://github.com/user-attachments/assets/42ba9eef-8fba-421a-8ace-cfd003520b89)
+
 **Telegram:** https://t.me/Ktot17  
 
 **Роль:** Undefined
